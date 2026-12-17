@@ -1,0 +1,100 @@
+<!------------T----------->
+<div class="card border-primary mb-3">
+  <div class="card-body">
+    <h5 class="card-title text-primary mb-2">Хроника обращений в ГЖИ</h5>
+    <p class="card-text mb-0">
+      На четыре разных письма ГЖИ присылала ответы под копирку.
+    </p>
+  </div>
+</div>
+<style>
+  .table-dark th {
+    border-right: 2px solid #fff;
+  }
+  .table-dark th:last-child {
+    border-right: 0;
+  }
+  .table-dark tr + tr th {
+    border-top: 2px solid #fff;
+  }
+</style>
+<div class="table-responsive">
+  <table class="table table-bordered table-sm" style="font-size: 0.9em;">
+    <thead class="table-dark">
+      <tr>
+        <th colspan="3" class="text-center">Входящие ГЖИ</th>
+        <th colspan="5" class="text-center">Исходящие ГЖИ</th>
+      </tr>
+      <tr>
+        <th style="width: 4%;">№</th>
+        <th style="width: 10%;">дата регистрации</th>
+        <th style="width: 22%;">входящий №</th>
+        <th style="width: 4%;">№</th>
+        <th style="width: 16%;">дата регистрации и №</th>
+        <th style="width: 14%;"></th>
+        <th style="width: 16%;">вступительная часть</th>
+        <th style="width: 14%;">ответ</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      
+        <tr>
+          <td class="text-center">1</td>
+          <td>07.09.2026</td>
+          <td>№24424/48-ПГ <a href='/a' class='badge badge-danger'>А</a></td>
+          <td class="text-center">1</td>
+          <td>02.10.2026 №24425/48-ПГ <a href='/e' class='badge badge-danger'>Е</a></td>
+          <td>на №24425/48-ПГ от 07.09.2026</td>
+          <td>Заместитель начальника инспекции Мельников Е.А.</td>
+          <td>Начальник отдела И.С.Ежов 203 51 53 <br> Т.А.Зацепина 203 51 53</td>
+        </tr>
+      
+        <tr>
+          <td class="text-center">2</td>
+          <td>07.09.2026</td>
+          <td>№24425/48-ПГ <a href='/b' class='badge badge-danger'>Б</a></td>
+          <td class="text-center">2</td>
+          <td>02.10.2026 №24425/48-ПГ <a href='/zh' class='badge badge-danger'>Ж</a></td>
+          <td>на №24425/48-ПГ от 07.09.2026</td>
+          <td>Начальник отдела И.С.Ежов 203 51 53 <br> О.А. Новикова 227 04-87</td>
+          <td>Начальник отдела И.С.Ежов 203 51 53 <br> Т.А.Зацепина 203 51 53</td>
+        </tr>
+      
+        <tr>
+          <td class="text-center">3</td>
+          <td>12.10.2026</td>
+          <td>№10.4/3.1/01890<a href='/b1' class='badge badge-danger'>В1</a> (от 07.10.2026 №ПГ 22733 Мэрия) <a href='/v' class='badge badge-danger'>В</a></td>
+          <td class="text-center">3</td>
+          <td>19.11.2026 №29325/48-ПГ <a href='/z' class='badge badge-danger'>З</a></td>
+          <td>на №29325/48-ПГ от 21.10.2026</td>
+          <td>Начальник отдела И.С.Ежов 203 51 53 <br> О.А. Новикова 227 04-87</td>
+          <td>Начальник отдела И.С.Ежов 203 51 53 <br> Т.А.Зацепина 203 51 53</td>
+        </tr>
+      
+        <tr>
+          <td class="text-center">4</td>
+          <td>29.10.2026</td>
+          <td>№10.4/3.1/02008<a href='/g1' class='badge badge-danger'>Г1</a> (от 25.10.2026 №ПГ25768 Мэрия) <a href='/g' class='badge badge-danger'>Г</a></td>
+          <td class="text-center">4</td>
+          <td>30.11.2026 №31133/44-ПГ <a href='/i' class='badge badge-danger'>И</a></td>
+          <td>на №31133/48-ПГ от 03.11.2026 <br> на №31203/48-ПГ от 03.11.2026</td>
+          <td>Начальник отдела И.С.Ежов 203 51 53 <br> Фисенко И.Н. 222-38-42</td>
+          <td></td>
+        </tr>
+      
+        <tr>
+          <td class="text-center">5</td>
+          <td>17.11.2026</td>
+          <td>№15189/48/15-ПГ/СО2 <a href='/d' class='badge badge-danger'>Д</a> (Заместитель начальника управления М.В. Захарова Торопцева Е.К. 228 68 81)</td>
+          <td class="text-center"></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      
+    </tbody>
+  </table>
+</div>
+<!------------T----------->
