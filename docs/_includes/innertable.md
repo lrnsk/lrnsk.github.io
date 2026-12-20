@@ -89,5 +89,12 @@
   <td><a href="/i" class="btn btn-outline-primary btn-sm">И — Ответ ГЖИ №004</a></td>
 </tr>
 
+<tr>
+  <td class="text-center">
+    <a href="/k" class="badge badge-danger">K</a>
+  </td>
+  <td><a href="/k" class="btn btn-outline-primary btn-sm">К — Ответ ГЖИ №005</a></td>
+</tr>
+
   </tbody>
 </table>
