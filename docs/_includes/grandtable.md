@@ -48,13 +48,13 @@
   /* Подсветка строки при переходе по ссылке */
   #incoming-3:target,
   #incoming-4:target {
-    background-color: #fff3cd;
+    background-color: #f1f1f1;
   }
 </style>
 
 <div class="table-responsive">
   <table class="table table-bordered table-sm" style="font-size: 0.9em;">
-    <thead class="thead-dark">
+    <thead class="table-dark">
       <tr>
         <th colspan="3" class="text-center">Входящие ГЖИ</th>
         <th colspan="5" class="text-center">Исходящие ГЖИ</th>
